@@ -21,7 +21,7 @@
     <dct:spatial rdf:resource="http://datos.gob.es/recurso/sector-publico/territorio/Autonomia/Comunitat-Valenciana"/>
     <dct:description xml:lang="es">Servicio de datos abiertos de la Generalitat Valenciana</dct:description>
     <dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/A10002983"/>
-    <dcat:themeTaxonomy rdf:resource="http://datos.gob.es/kos/sector-publico/sector/"/>
+	<dcat:themeTaxonomy rdf:resource="http://datos.gob.es/kos/sector-publico/sector"/>
     <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-10-10T08:00:00</dct:issued>
     <dct:license rdf:resource="http://www.gvaoberta.gva.es/va/aviso-legal"/>
     <dcat:record>
