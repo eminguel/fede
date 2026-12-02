@@ -1,0 +1,103 @@
+<rdf:RDF xmlns:foaf="http://xmlns.com/foaf/0.1/" 
+	xmlns:owl="http://www.w3.org/2002/07/owl#" 
+	xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" 
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 
+	xmlns:dcat="http://www.w3.org/ns/dcat#" 
+	xmlns:dct="http://purl.org/dc/terms/" 
+	xmlns:time="http://www.w3.org/2006/time#" 
+	xmlns:dc="http://purl.org/dc/elements/1.1/" 
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema#" 
+	xmlns:dcatap="http://data.europa.eu/r5r/" 
+	xmlns:vcard="http://www.w3.org/2006/vcard/ns#">
+	
+    <dcat:Catalog rdf:about="https://opendata-ajuntament.barcelona.cat/data/federador.rdf">
+		<dct:title xml:lang="en">Open Data BCN</dct:title>
+		<dct:title xml:lang="ca">Open Data BCN</dct:title>
+		<dct:title xml:lang="es">Open Data BCN</dct:title>
+		<dct:description xml:lang="en">Barcelona&#39;s City Hall Open Data Service</dct:description>
+		<dct:description xml:lang="ca">Servei de dades obertes de l&#39;Ajuntament de Barcelona</dct:description>
+		<dct:description xml:lang="es">Servicio de datos abiertos del Ayuntamiento de Barcelona</dct:description>
+		<dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/L01080193"/>
+        <dct:identifier>https://opendata-ajuntament.barcelona.cat/data/federador.rdf</dct:identifier>
+        <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-02-23T08:00:00Z</dct:issued>
+        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-02T13:09:20.493700Z</dct:modified>
+        <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/CAT"/>
+        <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+        <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
+        <dcat:themeTaxonomy rdf:resource="http://datos.gob.es/kos/sector-publico/sector"/>
+        <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/place/ESP_BCN"/>
+        <foaf:homepage rdf:resource="https://opendata-ajuntament.barcelona.cat/data/"/>
+        <dct:license rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
+
+
+		<dcat:dataset>
+            <dcat:Dataset rdf:about="https://opendata-ajuntament.barcelona.cat/data/dataset/autenticacions-punts-recarrega-electric">
+				<dct:title xml:lang="en">Authentication of electric vehicle charging points in the city of Barcelona </dct:title>
+				<dct:title xml:lang="ca">Autenticacions als punts de recàrrega del vehicle elèctric de la ciutat de Barcelona</dct:title>
+				<dct:title xml:lang="es">Autenticaciones los puntos de recarga del vehículo eléctrico de la ciudad de Barcelona </dct:title>
+				<dct:description xml:lang="en">Authentication of electric vehicle charging points in the city of Barcelona </dct:description>
+				<dct:description xml:lang="ca">Autenticacions als punts de recàrrega del vehicle elèctric de la ciutat de Barcelona</dct:description>
+				<dct:description xml:lang="es">Autenticaciones los puntos de recarga del vehículo eléctrico de la ciudad de Barcelona </dct:description>
+				<dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-03-25T13:35:40.911977Z</dct:modified>
+				<dcat:theme rdf:resource="http://datos.gob.es/kos/sector-publico/sector/transporte"/>
+                <dcatap:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg_impl/2023/138/oj"/>
+                <dcatap:hvdCategory rdf:resource="http://data.europa.eu/bna/c_b79e35eb"/>
+                <dcat:keyword xml:lang="en">Alt Valor</dcat:keyword>
+				<dcat:keyword xml:lang="en">Autenticaciones</dcat:keyword>
+				<dcat:keyword xml:lang="en">BSM</dcat:keyword>
+				<dcat:keyword xml:lang="en">Puntos recarga vehículo eléctrico</dcat:keyword>
+				<dcatap:applicableLegislation rdf:resource="https://www.boe.es/eli/es/rd/2023/08/22/729"/>
+                <dct:spatial rdf:resource="http://publications.europa.eu/resource/authority/place/ESP_BCN"/>
+                <dct:identifier>https://opendata-ajuntament.barcelona.cat/data/dataset/autenticacions-punts-recarrega-electric</dct:identifier>
+                <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-22T00:00:00Z</dct:issued>
+				<dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/CAT"/>
+                <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG"/>
+                <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
+                <dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/L01080193"/>
+                <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+                <dct:license rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
+                <dct:references>https://opendata-ajuntament.barcelona.cat/data/en/dataset/autenticacions-punts-recarrega-electric</dct:references>
+                <dct:references>https://opendata-ajuntament.barcelona.cat/data/ca/dataset/autenticacions-punts-recarrega-electric</dct:references>
+                <dct:references>https://opendata-ajuntament.barcelona.cat/data/es/dataset/autenticacions-punts-recarrega-electric</dct:references>
+                <dcat:contactPoint>
+                    <vcard:Organization>
+                        <vcard:organization-name xml:lang="es">B:SM Barcelona de Serveis Municipals</vcard:organization-name>
+						<vcard:fn xml:lang="es">B:SM</vcard:fn>
+						<vcard:hasUID rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/L01080193"/>
+						<vcard:hasURL rdf:resource="https://opendata-ajuntament.barcelona.cat/data//es/dataset/autenticacions-punts-recarrega-electric"/>
+						<vcard:hasEmail rdf:resource="mailto:contacto@bcn.org"/>
+						<vcard:hasTelephone rdf:resource="tel:.+3491222222"/>
+                    </vcard:Organization>
+                </dcat:contactPoint>
+                <dct:temporal>
+                    <dct:PeriodOfTime>
+                        <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2016-01-01T00:00:00Z</dcat:startDate>
+                        <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-11-01T00:00:00Z</dcat:endDate>
+                    </dct:PeriodOfTime>
+                </dct:temporal>
+				<dcat:distribution>
+                    <dcat:Distribution>
+                        <dct:identifier>https://opendata-ajuntament.barcelona.cat/data/dataset/autenticacions-punts-recarrega-electric/resource/ea5ad312-e580-4c17-8186-c30df1a7e9bf</dct:identifier>
+						<dct:title xml:lang="en">auth_punts_recarrega.json </dct:title>
+						<dct:title xml:lang="ca">auth_punts_recarrega.json </dct:title>
+						<dct:title xml:lang="es">auth_punts_recarrega.json </dct:title>
+						<dct:description xml:lang="en">Barcelona&#39;s City Hall Open Data Service</dct:description>
+                        <dct:description xml:lang="ca">Servei de dades obertes de l&#39;Ajuntament de Barcelona</dct:description>
+                        <dct:description xml:lang="es">Servicio de datos abiertos del Ayuntamiento de Barcelona</dct:description>
+                        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
+                        <dcatap:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg_impl/2023/138/oj"/>
+                        <dcatap:applicableLegislation rdf:resource="http://data.europa.eu/eli/dir/2007/2/2019-06-26"/><dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">179</dcat:byteSize><dct:license rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
+                        <dcat:accessURL rdf:resource="https://opendata-ajuntament.barcelona.cat/data/dataset/c85fbdee-2964-4f59-8cf6-ed56da9cd205/resource/ea5ad312-e580-4c17-8186-c30df1a7e9bf/download"/>
+                        <dcat:downloadURL rdf:resource="https://opendata-ajuntament.barcelona.cat/data/dataset/c85fbdee-2964-4f59-8cf6-ed56da9cd205/resource/ea5ad312-e580-4c17-8186-c30df1a7e9bf/download"/>
+                        <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-22T14:11:38.433866Z</dct:issued>
+                        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-08-10T07:59:20.858201Z</dct:modified>
+                        <dct:license rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
+                        <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+                        <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
+                        <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
+                    </dcat:Distribution>
+                </dcat:distribution>
+				</dcat:Dataset>
+        </dcat:dataset>
+		</dcat:Catalog>
+</rdf:RDF>
