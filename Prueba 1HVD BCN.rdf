@@ -41,7 +41,7 @@
 				<dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-03-25T13:35:40.911977Z</dct:modified>
 				<dcat:theme rdf:resource="http://datos.gob.es/kos/sector-publico/sector/transporte"/>
                 <dcatap:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg_impl/2023/138/oj"/>
-                <dcatap:hvdCategory rdf:resource="http://data.europa.eu/bna/c_b79e35eb"/>
+                <dcatap:hvdCategory rdf:resource="http://data.europa.eu/bna/c_4b74ea13"/>
                 <dcat:keyword xml:lang="en">Alt Valor</dcat:keyword>
 				<dcat:keyword xml:lang="en">Autenticaciones</dcat:keyword>
 				<dcat:keyword xml:lang="en">BSM</dcat:keyword>
