@@ -95,9 +95,10 @@
 		</adms:identifier>
 		<adms:identifier>
 			<adms:Identifier rdf:nodeID="N90d62eab030d43b6bafc4d6382041a21">
-				<skos:notation>IdentificadorCODSI1</skos:notation>
-				<skos:notation>IdentificadorCODSI2</skos:notation>
+				<skos:notation>IdentificadorCODSI</skos:notation>
 				<foaf:page rdf:resource="https://www.idee.es/csw-codsi-idee/srv/api/records/spaignsioseAR2017/formatters/xml"/>
+				<foaf:page rdf:resource="https://www.idee.es/csw-codsi-idee/srv/api/records/spaignsioseAR2017/formatters/json"/>
+				<foaf:page rdf:resource="https://www.idee.es/csw-codsi-idee/srv/api/records/spaignsioseAR2017/formatters/csv"/>
 				<foaf:homepage rdf:resource="https://www.idee.es"/>
 			</adms:Identifier>
 		</adms:identifier>
