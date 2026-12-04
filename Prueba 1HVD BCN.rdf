@@ -86,7 +86,9 @@
                         <dct:description xml:lang="es">Servicio de datos abiertos del Ayuntamiento de Barcelona</dct:description>
                         <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
                         <dcatap:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg_impl/2023/138/oj"/>
-                        <dcatap:applicableLegislation rdf:resource="http://data.europa.eu/eli/dir/2007/2/2019-06-26"/><dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">179</dcat:byteSize><dct:license rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
+                        <dcatap:applicableLegislation rdf:resource="http://data.europa.eu/eli/dir/2007/2/2019-06-26"/>
+						<dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">179</dcat:byteSize>
+						<dct:license rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
                         <dcat:accessURL rdf:resource="https://opendata-ajuntament.barcelona.cat/data/dataset/c85fbdee-2964-4f59-8cf6-ed56da9cd205/resource/ea5ad312-e580-4c17-8186-c30df1a7e9bf/download"/>
                         <dcat:downloadURL rdf:resource="https://opendata-ajuntament.barcelona.cat/data/dataset/c85fbdee-2964-4f59-8cf6-ed56da9cd205/resource/ea5ad312-e580-4c17-8186-c30df1a7e9bf/download"/>
                         <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-22T14:11:38.433866Z</dct:issued>
