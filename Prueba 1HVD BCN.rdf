@@ -17,7 +17,7 @@
 		<dct:description xml:lang="en">Barcelona&#39;s City Hall Open Data Service</dct:description>
 		<dct:description xml:lang="ca">Servei de dades obertes de l&#39;Ajuntament de Barcelona</dct:description>
 		<dct:description xml:lang="es">Servicio de datos abiertos del Ayuntamiento de Barcelona</dct:description>
-		<dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/L01080193"/>
+		<dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/E0DAT0001"/>
         <dct:identifier>https://opendata-ajuntament.barcelona.cat/data/federador.rdf</dct:identifier>
         <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2017-02-23T08:00:00Z</dct:issued>
         <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-02T13:09:20.493700Z</dct:modified>
