@@ -60,7 +60,11 @@
 						<dcat:accessURL rdf:resource="http://dcat-ap-es.ejemplo.org/files/distribucion-ejemplo"/>
 						<dcat:downloadURL rdf:resource="http://dcat-ap-es.ejemplo.org/files/distribucion-ejemplo/download"/>
 
-						<dct:license rdf:resource="http://milicenciapersonal.com"/>
+						<dct:license>
+							<dct:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/legalcode.es">
+								<skos:exactMatch rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
+							</dct:LicenseDocument>
+						</dct:license>
 											
 						<dct:title xml:lang="es">Distribución de ejemplo1</dct:title>
 						<dct:description xml:lang="es">Distribución de ejemplo1</dct:description>
