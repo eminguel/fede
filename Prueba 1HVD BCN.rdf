@@ -100,7 +100,6 @@
                         <dcat:downloadURL rdf:resource="https://opendata-ajuntament.barcelona.cat/data/dataset/c85fbdee-2964-4f59-8cf6-ed56da9cd205/resource/ea5ad312-e580-4c17-8186-c30df1a7e9bf/download"/>
                         <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-22T14:11:38.433866Z</dct:issued>
                         <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-08-10T07:59:20.858201Z</dct:modified>
-                        <dct:license rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
                         <dct:rights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
                         <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/json"/>
                         <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON"/>
