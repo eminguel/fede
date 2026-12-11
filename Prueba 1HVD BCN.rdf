@@ -8,6 +8,7 @@
 	xmlns:dc="http://purl.org/dc/elements/1.1/" 
 	xmlns:xsd="http://www.w3.org/2001/XMLSchema#" 
 	xmlns:dcatap="http://data.europa.eu/r5r/" 
+	xmlns:skos="http://www.w3.org/2004/02/skos/core#" 
 	xmlns:vcard="http://www.w3.org/2006/vcard/ns#">
 	
     <dcat:Catalog rdf:about="https://opendata-ajuntament.barcelona.cat/data/federador.rdf">
