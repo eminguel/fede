@@ -139,14 +139,14 @@
 			</dcat:Dataset>
         </dcat:dataset>
 		
-        <vcard:Organization rdf:about="http://dcat-ap-es.ejemplo.org/contact">
+        <vcard:Kind rdf:about="http://dcat-ap-es.ejemplo.org/contact">
             <vcard:organization-name xml:lang="es">Organismo</vcard:organization-name>
             <vcard:fn xml:lang="es">Oficina del dato</vcard:fn>
             <vcard:hasURL rdf:resource="http://dcat-ap-es.ejemplo.org/"/>
             <vcard:hasUID rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/E0DAT0001"/>
             <vcard:hasEmail rdf:resource="mailto:info-contacto@dcat-ap-es.ejemplo.org"/>
             <vcard:hasTelephone rdf:resource="tel:.+3491222222"/>
-        </vcard:Organization>
+        </vcard:Kind>
 	
 	</dcat:Catalog>
 </rdf:RDF>
