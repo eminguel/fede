@@ -45,7 +45,7 @@
                 <dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/E0DAT0001"/>
                 <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
 
-				<dcat:contactPoint rdf:resource="http://dcat-ap-es.ejemplo.org/contact"/>
+
 			
                 <dct:temporal>
                     <dct:PeriodOfTime>
