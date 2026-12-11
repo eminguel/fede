@@ -7,7 +7,7 @@
 	xmlns:time="http://www.w3.org/2006/time#" 
 	xmlns:xsd="http://www.w3.org/2001/XMLSchema#" 
 	xmlns:dcatap="http://data.europa.eu/r5r/" 
-	xmlns:skos="http://www.w3.org/2004/02/skos/core#" 
+
 	xmlns:vcard="http://www.w3.org/2006/vcard/ns#">
 	
     <dcat:Catalog rdf:about="http://dcat-ap-es.ejemplo.org/catalogo">
@@ -147,9 +147,7 @@
 			</dcat:Dataset>
         </dcat:dataset>
 		
-	<dct:LicenseDocument rdf:about="http://milicenciapersonal.com">
-		<skos:exactMatch rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
-	</dct:LicenseDocument>
+
 	
 	</dcat:Catalog>
 </rdf:RDF>
