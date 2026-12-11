@@ -34,7 +34,9 @@
 				<dct:description xml:lang="en">Description of the example HVD dataset1</dct:description>
 				
 				<dcatap:hvdCategory rdf:resource="http://data.europa.eu/bna/c_164e0bf5"/> 
-				
+
+				<dcat:contactPoint rdf:resource="http://dcat-ap-es.ejemplo.org/contact"/>
+
 				<dct:license rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
 				<dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-22T00:00:00Z</dct:issued>
 				<dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-03-25T13:35:40.911977Z</dct:modified>
@@ -44,9 +46,6 @@
                 <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
                 <dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/E0DAT0001"/>
                 <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
-
-
-			
                 <dct:temporal>
                     <dct:PeriodOfTime>
                         <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2016-01-01T00:00:00Z</dcat:startDate>
@@ -88,7 +87,9 @@
 				<dct:description xml:lang="en">Description of the example HVD dataset2</dct:description>
 				
 				<dcatap:hvdCategory rdf:resource="http://data.europa.eu/bna/c_d13a4420"/> 
-				
+
+				<dcat:contactPoint rdf:resource="http://dcat-ap-es.ejemplo.org/contact"/>
+
 				<dct:license rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/> 
 				<dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-22T00:00:00Z</dct:issued>
 				<dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-03-25T13:35:40.911977Z</dct:modified>
@@ -137,5 +138,15 @@
 	<dct:LicenseDocument rdf:about="http://www.milicenciaparticular.com">
     	<skos:exactMatch rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
 	</dct:LicenseDocument>
+
+    <!-- Definición única del punto de contacto -->
+    <vcard:Organization rdf:about="http://dcat-ap-es.ejemplo.org/contact">
+        <vcard:organization-name xml:lang="es">Organismo</vcard:organization-name>
+        <vcard:fn xml:lang="es">Oficina del dato</vcard:fn>
+        <vcard:hasURL rdf:resource="http://dcat-ap-es.ejemplo.org/"/>
+        <vcard:hasUID rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/E0DAT0001"/>
+        <vcard:hasEmail rdf:resource="mailto:info-contacto@dcat-ap-es.ejemplo.org"/>
+        <vcard:hasTelephone rdf:resource="tel:.+3491222222"/>
+    </vcard:Organization>
 
 </rdf:RDF>
