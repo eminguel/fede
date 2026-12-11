@@ -148,7 +148,9 @@
 			</dcat:Dataset>
         </dcat:dataset>
 		
-
+	<dct:LicenseDocument rdf:about="http://milicenciapersonal.com">
+		<skos:exactMatch rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
+	</dct:LicenseDocument>
 	
 	</dcat:Catalog>
 </rdf:RDF>
