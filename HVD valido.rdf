@@ -125,23 +125,25 @@
 			</dcat:Dataset>
         </dcat:dataset>
 
-		<dcat:DataService rdf:about="http://dcat-ap-es.ejemplo.org/dataservice/dataservice-ejemplo-1">
-			<dcatap:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg_impl/2023/138/oj"/>
-			<dcatap:hvdCategory rdf:resource="http://data.europa.eu/bna/c_be47b010"/> 
-			<dct:title xml:lang="es">Servicio de datos vía API</dct:title>
-			<dct:title xml:lang="en">Data service via API</dct:title>
-			<dcat:endpointURL rdf:resource="https://dcat-ap-es.ejemplo.org/api/v2/"/>
-			<dcat:endpointDescription rdf:resource="https://dcat-ap-es.ejemplo.org/openAPI/index.html"/>
-			<foaf:page rdf:resource="https://dcat-ap-es.ejemplo.org/api/sla.html"/>
-			<dct:license rdf:resource="http://www.milicenciaparticular.com"/>
-			<dcat:contactPoint rdf:resource="http://dcat-ap-es.ejemplo.org/contact"/>
-			<dcat:servesDataset rdf:resource="http://dcat-ap-es.ejemplo.org/dataset/dataset-HVD-ejemplo2"/>
+		<dcat:service>
+			<dcat:DataService rdf:about="http://dcat-ap-es.ejemplo.org/dataservice/dataservice-ejemplo-1">
+				<dcatap:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg_impl/2023/138/oj"/>
+				<dcatap:hvdCategory rdf:resource="http://data.europa.eu/bna/c_be47b010"/> 
+				<dct:title xml:lang="es">Servicio de datos vía API</dct:title>
+				<dct:title xml:lang="en">Data service via API</dct:title>
+				<dcat:endpointURL rdf:resource="https://dcat-ap-es.ejemplo.org/api/v2/"/>
+				<dcat:endpointDescription rdf:resource="https://dcat-ap-es.ejemplo.org/openAPI/index.html"/>
+				<foaf:page rdf:resource="https://dcat-ap-es.ejemplo.org/api/sla.html"/>
+				<dct:license rdf:resource="http://www.milicenciaparticular.com"/>
+				<dcat:contactPoint rdf:resource="http://dcat-ap-es.ejemplo.org/contact"/>
+				<dcat:servesDataset rdf:resource="http://dcat-ap-es.ejemplo.org/dataset/dataset-HVD-ejemplo2"/>
 			
-			<dct:description xml:lang="es">Servicio de datos vía API que permite el acceso a datos en tiempo real</dct:description>
-			<dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/Identificador_Organismo"/>
-			<dcat:theme rdf:resource="http://datos.gob.es/kos/sector-publico/sector/medio-ambiente"/>
+				<dct:description xml:lang="es">Servicio de datos vía API que permite el acceso a datos en tiempo real</dct:description>
+				<dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/Identificador_Organismo"/>
+				<dcat:theme rdf:resource="http://datos.gob.es/kos/sector-publico/sector/medio-ambiente"/>
 			
-		</dcat:DataService>
+			</dcat:DataService>
+		</dcat:service>
 		
 	</dcat:Catalog>
 	
