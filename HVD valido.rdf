@@ -72,7 +72,7 @@
 						<dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">179</dcat:byteSize>
                         <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-02-22T14:11:38.433866Z</dct:issued>
                         <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-08-10T07:59:20.858201Z</dct:modified>
-						
+						<dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
                     </dcat:Distribution>
                 </dcat:distribution>
 			</dcat:Dataset>
@@ -119,7 +119,7 @@
 						<dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">436</dcat:byteSize>
                         <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2020-02-22T14:11:38.433866Z</dct:issued>
                         <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-08-10T07:59:20.858201Z</dct:modified>
-						
+						<dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/STABLE"/>
                     </dcat:Distribution>
                 </dcat:distribution>
 			</dcat:Dataset>
@@ -148,6 +148,7 @@
 	<!-- Definición única de la licencia particular pero asimilable a CC_BY_4_0 -->
 	<dct:LicenseDocument rdf:about="http://www.milicenciaparticular.com">
     	<skos:exactMatch rdf:resource="http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"/>
+		<dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
 	</dct:LicenseDocument>
 
     <!-- Definición única del punto de contacto -->
