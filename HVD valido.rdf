@@ -141,7 +141,7 @@
 				<dct:description xml:lang="es">Servicio de datos vía API que permite el acceso a datos en tiempo real</dct:description>
 				<dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/E0DAT0001"/>
 				<dcat:theme rdf:resource="http://datos.gob.es/kos/sector-publico/sector/medio-ambiente"/>
-			
+				<dcat:keyword xml:lang="es">Alto Valor</dcat:keyword>
 			</dcat:DataService>
 		</dcat:service>
 		
