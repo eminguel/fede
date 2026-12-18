@@ -14,7 +14,7 @@
     <foaf:homepage rdf:resource="https://datos.comunidad.madrid/catalog"/>
     <dct:publisher rdf:resource="http://datos.gob.es/recurso/sector-publico/org/Organismo/A13002908"/>
     <dcat:themeTaxonomy rdf:resource="http://datos.gob.es/kos/sector-publico/sector"/>
-    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
+	<dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/SPA"/>
     <dct:spatial rdf:resource="http://datos.gob.es/recurso/sector-publico/territorio/Autonomia/Comunidad-Madrid"/>
     <dct:license rdf:resource="http://sandbox-ckan.localidata.com/about"/>
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-11-09T20:00:07+01:00</dct:modified>
